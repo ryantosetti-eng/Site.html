@@ -1,0 +1,39 @@
+body{
+    background-color: darkblue;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+h1{
+    color: white;
+    text-align: center;
+}
+
+h2{
+    color: white;
+    text-align: center;
+    font-size: 26px;
+}
+
+p{
+    text-align: center;
+    font-size: 18px;
+}
+
+img{
+    height: 500;
+    display: block;
+    text-align: center;
+    margin: 50px auto;
+    border: 1px black;
+    border-radius: 50px;
+    
+}
+
+a{
+    display: block;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+}
